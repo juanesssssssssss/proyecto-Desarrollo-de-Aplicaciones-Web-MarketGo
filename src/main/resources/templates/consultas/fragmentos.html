@@ -56,12 +56,8 @@
 
                           th:method="post">
                         <input type="hidden" th:value="${p.idProducto}" name="idProducto"/>
-                        <button type="button"
-
-                                class="btn btn-sm btn-primary"
-
+                        <button type="button"class="btn btn-sm btn-primary"
                                 th:disabled="${p.existencias < 1}"
-
                                 onclick="addCart(this.form)">
                             <i class="fas fa-cart-plus"></i>
                         </button>
