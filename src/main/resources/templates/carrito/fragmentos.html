@@ -3,12 +3,12 @@
     <form action="/carrito/listado">
         <button
             type="submit"
-            class="btn btn-primary">
+            class="btn" style="background-color: white; color: black; border: 1px solid #ddd;">
             <i class="fas fa-cart-plus"></i>
             [[#{carrito.verCarrito}]] [[${#numbers.formatCurrency(carritoTotal)}]]
         </button>
     </form>
-</div>     
+</div>
 
 <!-- Fragmento 2, muestra el listado de productos del carrito de compras -->
 <section th:fragment="listadoCarrito" id="items">          
